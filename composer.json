@@ -1,5 +1,6 @@
 {
     "require": {
-        "kernl/kernl-update-checker": "^3.0"
+        "kernl/kernl-update-checker": "^3.0",
+        "guzzlehttp/guzzle": "^7.10"
     }
 }
